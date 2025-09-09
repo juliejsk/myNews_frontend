@@ -16,10 +16,7 @@ export const hiddenArticlesSlice = createSlice({
          
 
         },
-        // hideSelectedArticles: (state ) => {
-        //     state.value.isModalVisible = false
-            
-        // },
+        
         hiddenArticles: (state, action) => {
             state.value = state.value.filter(article => article.title !== action.payload.title);
         },
